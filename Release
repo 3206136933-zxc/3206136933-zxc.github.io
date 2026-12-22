@@ -1,12 +1,15 @@
-Origin: 3206136933-zxc 的源
-Label: 3206136933-zxc 的源
+Origin: 3206136933-zxc 的越狱软件源
+Label: 3206136933-zxc 的越狱软件源
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 3206136933-zxc 的越狱软件源
-Support: https://3206136933-zxc.github.io/
+Description: rootless / RootHide 双版本 · Sileo / Zebra 通用
+Support: https://3206136933-zxc.github.io/3206136933-zxc.github.io/
+MD5Sum:
+ 7db8f552d17aa13ad44c4f5d2697b5de  5973 Packages
+ cbd6a49ec7c66b35d60630e495a96061  2719 Packages.gz
 SHA256:
- 68c10e8bee853ff4a785ff37aa51d9f90679379ce93b8b99f066e24197e6fb36  5973  Packages
- 30c6d847b2b37e4f2160291d90d03079bc9cbf5f498e9f85355dbd581bf000a2  2709  Packages.gz
+ 68c10e8bee853ff4a785ff37aa51d9f90679379ce93b8b99f066e24197e6fb36  5973 Packages
+ 1a8b594fdd387753df296f97fdbe7a74b544c8f162e36cf4742a124126256587  2719 Packages.gz
