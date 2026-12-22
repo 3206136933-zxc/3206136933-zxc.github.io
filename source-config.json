@@ -2,9 +2,9 @@
   "name": "",
   "desc": "",
   "backgroundEnabled": true,
-  "sileoBannerEnabled": false,
-  "sileoBannerTitle": "",
+  "sileoBannerEnabled": true,
+  "sileoBannerTitle": "成年人请在未成年人帮助下安装使用",
   "sileoBannerFontSize": 12,
   "sileoBannerPackage": "",
-  "sileoBannerUpdatedAt": 0
+  "sileoBannerUpdatedAt": 1797934011015
 }
