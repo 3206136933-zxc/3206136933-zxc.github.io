@@ -58,23 +58,6 @@ Name: cn.zqbb.hellospeed_1.2.1_加速arm64.deb
 Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hellospeed
 
-Package: com.charlieleung.liquidify
-Architecture: iphoneos-arm64e
-Version: 1.4.0+localtest1
-Section: Tweaks
-Maintainer: Charlie Leung
-Installed-Size: 3208
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.charlieleung.liquidify_1.4.0_localtest1_iphoneos-arm64e.deb
-Size: 1258108
-MD5sum: 347eb72a8fb740e43be98151cd5e26a9
-SHA1: 70b5cc5d39abfd04fcbd17c178b15bb536071e88
-SHA256: 6823668e0c1c70838d0f1e30fbdbca56dd1cd4b32cd15bc95691944a730e4e8d
-SHA512: b1d86122758223897f66e49c1e3492ddae45db7efd0c4d60384504a3e37dad4a95b3f5e24000096fcbd8be08f480659e94618b3b3420a2db5312e123cf03c39a
-Description: Local test build with bundled, verified core data. Runtime testing required.
-Name: com.charlieleung.liquidify_1.4.0_iphoneos-arm64e.deb
-Author: Charlie Leung
-
 Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
 Version: 1.5.2
@@ -108,23 +91,6 @@ SHA512: 21d7be0107982faa7694842c0ac95b93b4876c6f515caa14d5b306396378ab49dec1ba25
 Description: 微信输入法启用毛玻璃效果，测试输入法版本号 3.5.0。1.2.6 独立适配浅色 Dock 风格毛玻璃，同时保留 1.2.5 暗黑模式效果。QQ群：205928931
 Name: 微信输入法_毛玻璃效果 Roothide
 Author: colorblack
-
-Package: com.go.mango
-Architecture: iphoneos-arm64e
-Version: 1.0-Beta14-4+offline-test2
-Section: Tweaks
-Maintainer: go
-Installed-Size: 44968
-Depends: mobilesubstrate
-Filename: debs/com.go.mango_1.0-Beta14-4+offline-test2_iphoneos-arm64e.deb
-Size: 25433608
-MD5sum: 87f55a14b8a2a05f8b1d9fc7107ccc36
-SHA1: 496f3b8032d45155044b01782c2e3dd13b7e7152
-SHA256: 8b962b03de595474572ae765c6a0c93d952a884571cda1bae4c83debd2947557
-SHA512: 5a38cac6ad61a4a1ee72879307b606277b75fde06bf3c46c8a950f134b3e48598181f008f02636324ed81e2c26f888df648571d4e874b015fd298dc370dc7e93
-Description: Mango分屏，小液微信液态美化，系统级真液态玻璃，全局返回小芒，视频壁纸等一些实用功能。
-Name: mango
-Author: go
 
 Package: com.local.sileodebdownloader
 Architecture: iphoneos-arm64e
