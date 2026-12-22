@@ -1,12 +1,12 @@
-Origin: 时期玩个咪～
-Label: 时期玩个咪～
+Origin: 3206136933-zxc 的源
+Label: 3206136933-zxc 的源
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 注意：成年人在未成年人的帮助下安装使用
+Description: 3206136933-zxc 的越狱软件源
 Support: https://3206136933-zxc.github.io/
 SHA256:
- 0ddab289dcf075fff6994bbe391205f9735c362d67dff51b717ef40573f9ca46  9307  Packages
- 9e87908a9d8ca575c4aa2ab7012ad83e4434d4296adebcc700c92de9f49f9165  3693  Packages.gz
+ 067e28fddb39ddd986cdb005fcbfe4e5b43146c07adfaaa227c6f9a4bba6c43b  8519  Packages
+ 0f27187c2112287372457dba2543aae0564520f91cc08d47ffbd34e216c8b43e  3423  Packages.gz
