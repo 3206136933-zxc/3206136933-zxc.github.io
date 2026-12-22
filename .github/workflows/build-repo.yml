@@ -2,7 +2,7 @@ name: Build Jailbreak Repo
 on:
   push:
     branches: [main]
-    paths: ['debs/**','scripts/**','overrides.json','categories.json','source-config.json','source-background.jpg']
+    paths: ['debs/**','scripts/**','overrides.json','categories.json','package-details.json','depictions/**','source-config.json','source-background.png','sileo-featured.json','sileo-banner.jpg','sileo-banner-source.jpg']
   workflow_dispatch:
     inputs:
       reason:
