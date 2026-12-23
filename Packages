@@ -1,7 +1,7 @@
 Package: com.rein.petdfyvoice
 Architecture: iphoneos-arm64e
 Version: 1.3.0
-Section: Tweaks
+Section: 大肥鱼之神
 Maintainer: Rein
 Installed-Size: 15378
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)

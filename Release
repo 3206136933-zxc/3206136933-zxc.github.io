@@ -8,8 +8,8 @@ Components: main
 Description: rootless / RootHide 双版本 · Sileo / Zebra 通用
 Support: https://3206136933-zxc.github.io/3206136933-zxc.github.io/
 MD5Sum:
- 522d5d19071e651a9427b6a1c5035f00  6750 Packages
- 12c5024d768781dfe59952ef9cd67a34  3075 Packages.gz
+ 65706b3b9030a165892051e6bfc953cd  6759 Packages
+ d755994c5ffe8a144f5a7645a2cc35d2  3082 Packages.gz
 SHA256:
- 4298e1b5980d5e2ace7d8b0e17d50b0204a12a489d33411db8ce00e2b63dec9b  6750 Packages
- 552edb6f5b2e46a9e9ac2e2c0b84323e26c307a70bb822eb4b2c4656d912476e  3075 Packages.gz
+ dd77cf8fea45c12114da8741e40b3c7ce4644b9743d5c7cc8bf694dad39d99fc  6759 Packages
+ d2791df60f55a6e2dcd3791d0f0fd0fbba4f89442f8039df0d70f34fe9526598  3082 Packages.gz
