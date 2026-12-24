@@ -1,5 +1,5 @@
-Origin: 3206136933-zxc 的越狱软件源
-Label: 3206136933-zxc 的越狱软件源
+Origin: 时期源
+Label: 时期源
 Suite: stable
 Version: 1.0
 Codename: ios
@@ -9,7 +9,7 @@ Description: rootless / RootHide 双版本 · Sileo / Zebra 通用
 Support: https://3206136933-zxc.github.io/3206136933-zxc.github.io/
 MD5Sum:
  65706b3b9030a165892051e6bfc953cd  6759 Packages
- d755994c5ffe8a144f5a7645a2cc35d2  3082 Packages.gz
+ 5c7834de1cd229514cadeb3de5a5fa2c  3082 Packages.gz
 SHA256:
  dd77cf8fea45c12114da8741e40b3c7ce4644b9743d5c7cc8bf694dad39d99fc  6759 Packages
- d2791df60f55a6e2dcd3791d0f0fd0fbba4f89442f8039df0d70f34fe9526598  3082 Packages.gz
+ 0fd8f7d136a297f8b51fa6565192c1c62a6acaecfd56c2b8d9992f6bee2cd8e0  3082 Packages.gz
