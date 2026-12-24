@@ -5,8 +5,11 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 3206136933-zxc 的越狱软件源
-Support: https://3206136933-zxc.github.io/
+Description: 好玩的源
+Support: https://3206136933-zxc.github.io/3206136933-zxc.github.io/
+MD5Sum:
+ 65706b3b9030a165892051e6bfc953cd  6759 Packages
+ 8f75bbe76fc81fbf960ea6d1190b2963  3082 Packages.gz
 SHA256:
- dd77cf8fea45c12114da8741e40b3c7ce4644b9743d5c7cc8bf694dad39d99fc  6759  Packages
- efa169874aaf07d28f0dacbec8f6a5f16def884f19b99ca2855732d339fc6f9c  3075  Packages.gz
+ dd77cf8fea45c12114da8741e40b3c7ce4644b9743d5c7cc8bf694dad39d99fc  6759 Packages
+ 4eebd83fe6df6bebe54d758af9fdeb19fb32d13cbeeada1e92bf8f5274bb9966  3082 Packages.gz
