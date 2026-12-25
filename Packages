@@ -1,4 +1,5 @@
 Package: com.rein.petdfyvoice
+SileoDepiction: https://3206136933-zxc.github.io/depictions/com.rein.petdfyvoice.json
 Architecture: iphoneos-arm64e
 Version: 1.3.0
 Section: 大肥鱼之神
@@ -17,7 +18,7 @@ Description: 总要玩一条肥鱼吧~
  成年鱼在未成年鱼帮助下安装使用
 Name: 大肥鱼之神
 Author: Rein
-Icon: https://repo.susubaby.cn/icons/PetDFY.png
+Icon: https://3206136933-zxc.github.io/depictions/images/com.rein.petdfyvoice/icon.png
 
 Package: cn.zqbb.fix120hz
 Architecture: iphoneos-arm64
@@ -128,6 +129,30 @@ SHA512: 829bf22d4c3814f7df7b6ae2ac8ad3cdc90f819823d8a1f321c5f077c6fe32670472b5a6
 Description: Download and export repository DEB files directly from Sileo.
 Name: Sileo DEB Downloader
 Author: Local
+
+Package: com.rein.petdfyvoice
+SileoDepiction: https://3206136933-zxc.github.io/depictions/com.rein.petdfyvoice.json
+Architecture: iphoneos-arm64e
+Version: 1.5.0~beta5+pdindependentnet1+petdexfix1+edgehold1+rootcopy1+onlineentry1+uipage1+forecast1+rootclean1+nativeprefs1+brief2+motion2+safemode2+uiadjust1
+Section: Tweaks
+Maintainer: 时期
+Installed-Size: 29101
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Conflicts: com.rein.petdfyassets.base4
+Replaces: com.rein.petdfyassets.base4
+Filename: debs/com.rein.petdfyvoice_1.5.0_beta5_pdindependentnet1_petdexfix1_edgehold1_rootcopy1_onlineentry1_uipage1_forecast1_rootclean1_nativeprefs1_brief2_motion2_safemode2_uiadjust1_iphoneos-arm64e.deb
+Size: 10914168
+MD5sum: 62bb2f848b6aa8c3b86e0640baf75be1
+SHA1: 39b5a8b81e7933160b5c83aec53c3081c3d2fbe7
+SHA256: ecf63acd6b0909d464361429340ffe567a80f7c775417d86b8560fc63d817e6b
+SHA512: 940570ca4382d4a1fa9e801d00d6a1348fbbf1d0a65e605adba31a65b9ffdc41c99b38358076020b1a247ed099fbb7aada325137b969d8ce805702bde7ca9c99
+Description: 总要玩一条肥鱼吧~
+ 成年鱼在未成年鱼帮助下安装使用
+ Includes the four original PetDFY character resources.
+ No separate base4 resource package is needed.
+Name: 大肥鱼之神
+Author: 时期
+Icon: https://3206136933-zxc.github.io/depictions/images/com.rein.petdfyvoice/icon.png
 
 Package: com.susudear.screencore
 Architecture: iphoneos-arm64e
