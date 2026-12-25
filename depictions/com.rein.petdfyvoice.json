@@ -1,0 +1,28 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "介绍",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "com.rein.petdfyvoice",
+          "useMargins": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{220, 390}",
+          "itemCornerRadius": 10,
+          "screenshots": [
+            {
+              "url": "https://3206136933-zxc.github.io/depictions/images/com.rein.petdfyvoice/1798162470880_1.jpg",
+              "accessibilityText": "com.rein.petdfyvoice 截图 1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
